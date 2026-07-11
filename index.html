@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ទេសចរខេត្ដកំពង់ធំ - Tourism in Kampong Thom</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fdfdfd;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION BAR --- */
+        header {
+            background-color: #4319cb; 
+            color: #f8fdfd;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .branding {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .branding h3 {
+            font-size: 20px;
+            color: #eaf1f8;
+            font-weight: 600;
+        }
+ 
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+        }
+
+        nav a {
+            color: #f9f9f9;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #93bf10;
+            background-color: #f0f7fc;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMVo0FzWbYBCu74BPj7sQdmcpqDoF1CLz6AYx3Xr-dukJOP1axxJpghre4&s=10'); 
+            background-repeat: no-repeat;
+            background-position: center; 
+            background-size: cover; 
+            color: #ffffff;
+            padding: 120px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;  
+            text-align: center;  
+            min-height: 450px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: #f0f0f0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+        }
+
+        .btn-start {
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 12px 35px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;  
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+        }
+
+        .btn-start:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.6);
+        }
+
+        /* --- ABOUT SECTION --- */
+        .about-section {
+            max-width: 850px;
+            margin: 60px auto; 
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .about-section h2 {
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .about-section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #3498db;
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .about-section p {
+            font-size: 16px;
+            color: #4a5568;
+            margin-bottom: 25px;
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .about-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #4319cb; 
+            color: #bdc3c7;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 14px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="branding">
+            <div class="logo">
+                <img src="plam.png" width="50px" height="50px" alt="Logo">
+            </div>
+            <h3>ទេសចរខេត្ដកំពង់ធំ</h3>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">ទំព័រដើម</a></li>
+                <li><a href="gallery.html">តំបន់ទេសចរណ៍</a></li>
+                <li><a href="contact.html">ព្រឹក្សា&ចុះឈ្មោះ</a></li>
+                <li><a href="register.html">សេវាកម្មផ្សេងៗ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>សូមស្វាគមន៍មកកាន់ខេត្ដកំពង់ធំ</h1>
+        <p>ទេសភាពស្រស់ស្រាយ សេវាកម្មល្អ ផ្ដល់នូវផាសុកភាព</p>
+        <a href="#" class="btn-start">តោះដើរលេង</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <h2>ទេសចរណ៏នៅ កំពង់ធំ</h2>
+        <p>ទេសចរណ៍នៅក្នុង ខេត្តកំពង់ធំ ផ្តល់នូវបទពិសោធន៍ដ៏ស្ងប់ស្ងាត់មួយខុសប្លែកពីតំបន់ទេសចរណ៍ដ៏មមាញឹកដទៃទៀតនៅក្នុងប្រទេសកម្ពុជា តាមរយៈការរួមបញ្ចូលគ្នាយ៉ាងទាក់ទាញរវាងប្រវត្តិសាស្ត្រដ៏យូរលង់ និងសម្រស់ធម្មជាតិដ៏ស្រស់បំព្រងនៃជនបទ។ ត្បូងពេជ្រដ៏មានតម្លៃបំផុតរបស់ខេត្តនេះ គឺ ប្រាសាទសំបូរព្រៃគុក ដែលជាតំបន់បេតិកភណ្ឌពិភពលោករបស់អង្គការ UNESCO ដោយមានបង្កប់នូវប្រាសាទឥដ្ឋបុរាណតាំងពីសតវត្សរ៍ទី៧ ក្នុងសម័យមុនអង្គរ ហ៊ុំព័ទ្ធទៅដោយព្រៃព្រឹក្សាដ៏ត្រជាក់ស្រទន់ និងឫសឈើដុះព័ទ្ធជុំវិញយ៉ាងអស្ចារ្យ។ ក្រៅពីតំបន់ប្រវត្តិសាស្ត្រនេះ ភ្ញៀវទេសចរក៏អាចឡើងជណ្តើរចំនួន ៨០៩ កាំ ទៅកាន់កំពូលភ្នំ ភ្នំសន្ទុក ដែលជាទីសក្ការបូជាដ៏ស័ក្តិសិទ្ធិ អាចទស្សនាទិដ្ឋភាពវាលស្រែខៀវស្រងាត់ដាច់កន្ទុយភ្នែក និងរូបបដិមាព្រះពុទ្ធយ៉ាងផ្ចិតផ្ចង់ ឬក៏អាចទៅសម្រាកលំហែកាយនៅមាត់បឹងប្រទាល ព្រៃប្រាស់ ផងដែរ។ ជាមួយនឹងទីតាំងដ៏មានសក្តានុពលតាមបណ្តោយស្ទឹងសែន រួមទាំងសហគមន៍ស្នាក់នៅ (Homestays) ខេត្តកំពង់ធំបានបង្ហាញឱ្យភ្ញៀវទេសចរឃើញពីជីវភាពរស់នៅពិតៗរបស់ប្រជាជនខ្មែរនៅតាមជនបទ សិប្បកម្មក្នុងស្រុក និងផ្សារប្រពៃណីដ៏រស់រវើក។</p>
+    ​​​​​​​​​​​​​​​​​<p>Kampong Thom offers a peaceful, off-the-beaten-track alternative to Cambodia's bustling tourist hubs, serving as a captivating blend of ancient history and rustic countryside charm. The province's crowning jewel is Sambor Prei Kuk, a UNESCO World Heritage site featuring 7th-century pre-Angkorian brick temples blanketed by quiet forest and winding tree roots. Beyond these ruins, travelers can climb the 809 steps of Phnom Santuk, a sacred mountain offering panoramic views of local rice fields and elaborate Buddha shrines, or unwind by the tranquil waters of Prey Pros Lake. With its scenic location along the Stung Sen River and rich community-based homestays, Kampong Thom gives visitors an authentic look into rural Khmer life, local artisan workshops, and vibrant traditional markets.</p>
+    </section>
+
+    <footer>
+        <p>&copy; www.tourisminkompongthom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

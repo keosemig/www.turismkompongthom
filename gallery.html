@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful CSS Grid Image Gallery</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #4319cb; 
+            color: #f8fdfd;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .branding {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .branding h3 {
+            font-size: 20px;
+            color: #eaf1f8;
+            font-weight: 600;
+        }
+ 
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+        }
+
+        nav a {
+            color: #f9f9f9;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #93bf10;
+            background-color: #f0f7fc;
+        }
+
+
+        /* Main Content Grid */
+        main {
+            flex: 1;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 20px; 
+        }
+
+        /* Gallery Item & Zoom Animation */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;  
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            aspect-ratio: 4 / 3; 
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08); 
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .gallery-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        .image-caption {
+            font-weight: 500;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin-top: 8px; /* បង្កើតគម្លាតបន្តិចពីរូបភាព */
+            font-family: 'Khmer OS Battambang', sans-serif; /* សម្រាប់ពុម្ពអក្សរខ្មែរ */
+        }
+
+        /* Footer */
+        footer {
+            background-color: #4319cb; 
+            color: #bdc3c7;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="branding">
+            <div class="logo">
+                <img src="plam.png" width="50px" height="50px" alt="Logo">
+            </div>
+            <h3>ទេសចរខេត្ដកំពង់ធំ</h3>
+        </div>
+        <nav>
+                    <ul>
+                        <li><a href="index.html">ទំព័រដើម</a></li>
+                        <li><a href="gallery.html">ទេសចរណ៍</a></li>
+                        <li><a href="contact.html">ព្រឹក្សា&ចុះឈ្មោះ</a></li>
+                        <li><a href="register.html">សេវាកម្មផ្សេងៗ</a></li>
+                    </ul>
+        </nav>
+    </header>
+
+   <main>
+        <h1>ទេសភាពតំបន់ទេសចរណ៍នៅ​ខេត្ដ​កំពង់ធំ</h1>
+        
+        
+        <div class="gallery-container">
+            
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/40158240_1925478170850986_3054250917491638272_o-1024x682.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ១៖  ភ្នំសន្ទុក</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/1-960x600.png" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ២៖ ប្រាសាទសំបូរព្រៃគុក</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/200-1024x682.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៣៖ បឹង​សំរិទ្ធិ</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/photo_2017-04-16_10-37-35.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៤៖ ស្ទឹង​ជីនិត</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/5fe183283e50c-1024x767.jpeg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៥៖ ទំនប់​បង្ហៀរ​ទឹក ៦ មករា</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/vuth_1548390003_44673_63713-1024x681.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៦៖ រស្មី​ភូមិ​ពីរ​គីរី​បឹង​ក្រញោក</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/vuth_1565931055_16722_20473-300x300.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៧៖ ទំនប់​បង្ហៀរ​ទឹក​អូរមាន</p> 
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-item">
+                    <img src="https://www.kampucheathmey.com/wp-content/uploads/2021/12/36187949_618341391878058_5418192533433876480_o-1024x768.jpg" alt="Gallery Image 1">
+                </div>
+                <p class="image-caption">រូបភាពទី ៨៖ ធ្នស់​តាព្រំ</p> 
+            </div>
+
+        </div>
+        
+
+    </main>
+     
+    <footer>
+        <p>&copy; www.tourisminkompongthom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
